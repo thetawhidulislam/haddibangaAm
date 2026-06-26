@@ -1,0 +1,8 @@
+ECHO
+GORM
+GORM pg driver
+jwt 
+go playground validator
+env loader 
+github.com/joho/godotenv
+github.com/labstack/echo/v5/middleware
